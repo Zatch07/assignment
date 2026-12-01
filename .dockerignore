@@ -1,0 +1,13 @@
+.git
+.gitignore
+.github
+__pycache__
+*.py[cod]
+.pytest_cache
+.venv
+.env
+k8s
+kind-config.yaml
+Makefile
+README.md
+compose.yaml
